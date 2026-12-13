@@ -36,6 +36,8 @@ To bypass the syslog limitation, I utilized `tcpdump` on the target machine to c
 sudo tcpdump -i eth0 -n > ~/nmap_scan.log
 [<img width="725" height="402" alt="Screenshot 2026-12-05 153408" src="https://github.com/user-attachments/assets/06f503e3-06dc-4a22-8a00-ddb7248fb3fd" />
 ]
+
+```
 (This output clearly shows the Kali IP sending SYN packets to hundreds of unique ports).
 
 ## 📊 Phase 2: SIEM Detection Engineering
