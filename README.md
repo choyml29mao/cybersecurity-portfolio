@@ -50,4 +50,4 @@ Computer Science (Cyber Security) student building practical skills through hand
 
 ## 📫 Contact
 *   **GitHub:** [@choyml29mao](https://github.com/choyml29mao)
-*   **LinkedIn:** [Your LinkedIn URL]
+*   **LinkedIn:** [www.linkedin.com/in/choymingleong]
